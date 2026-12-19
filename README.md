@@ -28,7 +28,7 @@ A virtual IT environment representing a small business infrastructure consisting
 
 ### Virtual Machine Environment
 
-![Virtual Machine Environment](screenshots/virtual-machine-environment.png)
+![Virtual Machine Environment](virtual-machine-environment.png)
 
 *VirtualBox environment containing the three virtual machines used in this homelab.*
 
