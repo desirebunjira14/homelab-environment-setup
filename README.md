@@ -71,7 +71,7 @@ DHCP was disabled to allow manual configuration of static IP addresses and prepa
 
 #### Virtual Machine Resource Allocation
 
-![VM Resource Allocation](screenshots/vm-resource-allocation.png)
+![VM Resource Allocation](vm-resource-allocation.png)
 
 *Virtual machine hardware resource allocation within Oracle VirtualBox.*
 
@@ -88,7 +88,7 @@ Performed clean installations of Windows Server, Windows 11 and Ubuntu Server us
 - Developed familiarity with Windows Server administration.
 - Prepared the server for future Active Directory deployment.
 
-![Windows Server DC01](screenshots/windows-server-dc01.png)
+![Windows Server DC01](windows-server-dc01.png)
 
 *Windows Server virtual machine deployed as DC01.*
 
@@ -96,7 +96,7 @@ Performed clean installations of Windows Server, Windows 11 and Ubuntu Server us
 
 Explored Server Manager as a centralized interface for managing server configuration, roles, features and system information.
 
-![Server Manager](screenshots/server-manager.png)
+![Server Manager](server-manager.png)
 
 *Windows Server Manager administration interface.*
 
@@ -106,7 +106,7 @@ Explored Server Manager as a centralized interface for managing server configura
 - Configured the workstation hostname.
 - Prepared the workstation for future Active Directory domain integration.
 
-![Windows 11 PC01](screenshots/windows-11-pc01.png)
+![Windows 11 PC01](windows-11-pc01.png)
 
 *Windows 11 workstation deployed as PC01.*
 
@@ -116,7 +116,7 @@ Explored Server Manager as a centralized interface for managing server configura
 - Configured the Linux server hostname and local user account.
 - Developed familiarity with Linux command-line administration.
 
-![Ubuntu Server UB01](screenshots/ubuntu-server-ub01.png)
+![Ubuntu Server UB01](ubuntu-server-ub01.png)
 
 *Ubuntu Server command-line environment.*
 
@@ -153,7 +153,7 @@ Configured DC01 with a static IPv4 address to provide a consistent network ident
 | Default Gateway | 192.168.10.1 |
 | Preferred DNS | 1.1.1.1 |
 
-![Windows Server Static IP](screenshots/windows-server-static-ip.png)
+![Windows Server Static IP](windows-server-static-ip.png)
 
 *Manual IPv4 configuration on Windows Server DC01.*
 
@@ -168,7 +168,7 @@ Configured PC01 with a unique static IPv4 address within the same subnet.
 | Default Gateway | 192.168.10.1 |
 | Preferred DNS | 1.1.1.1 |
 
-![Windows 11 Static IP](screenshots/windows-11-static-ip.png)
+![Windows 11 Static IP](windows-11-static-ip.png)
 
 *Manual IPv4 configuration on Windows 11 PC01.*
 
@@ -217,7 +217,7 @@ ip -br addr
 ip route
 ```
 
-![Linux Network Configuration](screenshots/linux-network-configuration.png)
+![Linux Network Configuration](linux-network-configuration.png)
 
 *Ubuntu Server network configuration using the Linux command-line interface.*
 
@@ -284,7 +284,7 @@ ping 192.168.10.10
 
 The purpose of this test was to verify basic IP connectivity between the Windows 11 workstation and Windows Server across the LAB NAT Network.
 
-![PC01 to DC01 Connectivity Test](screenshots/pc01-connectivity-test.png)
+![PC01 to DC01 Connectivity Test](pc01-connectivity-test.png)
 
 *Network connectivity test performed from Windows 11 PC01 to Windows Server DC01 using the ping command.*
 
@@ -450,8 +450,8 @@ Aspiring IT Support & Infrastructure Professional
 
 ### Certifications
 
-- CompTIA A+
 - CompTIA Network+
+- CompTIA A+
 
 ### Education
 
